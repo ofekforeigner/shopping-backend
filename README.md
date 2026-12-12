@@ -97,7 +97,7 @@ The backend will start on port `8080`.
 The H2 console is available at:
 
 ```text
-http://localhost:8080/h2-console
+http://localhost:8080/console
 ```
 
 Use the database connection settings configured in `application.properties`.
